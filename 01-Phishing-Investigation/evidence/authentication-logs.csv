@@ -1,0 +1,7 @@
+time_simulated,account,source_ip,location_simulated,result
+09:00,employee@example.com,192.0.2.10,Bengaluru,Success
+09:15,employee@example.com,192.0.2.10,Bengaluru,Success
+09:20,employee@example.com,198.51.100.25,Russia,Failed
+09:21,employee@example.com,198.51.100.25,Russia,Failed
+09:22,employee@example.com,198.51.100.25,Russia,Success
+09:25,employee@example.com,198.51.100.25,Russia,Success

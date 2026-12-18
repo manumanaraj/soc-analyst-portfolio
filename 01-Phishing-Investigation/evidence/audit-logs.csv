@@ -1,0 +1,5 @@
+time_simulated,account,operation,detail
+09:26,employee@example.com,MailItemsAccessed,Mailbox access
+09:28,employee@example.com,FileDownloaded,15 confidential documents
+09:30,employee@example.com,New-InboxRule,External forwarding rule
+09:35,employee@example.com,Authentication method registered,Unfamiliar method

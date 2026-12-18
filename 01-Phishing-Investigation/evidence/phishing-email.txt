@@ -1,0 +1,9 @@
+SYNTHETIC TRAINING EVIDENCE — reconstructed from scenario, not raw headers
+From: support@micros0ft-security.example
+Subject: Urgent! Your Microsoft 365 password expires today
+Body: Your account will be suspended within 30 minutes. Verify your password immediately.
+URL: hxxps://office365-verify[.]example/login
+Attachment: None
+Scenario authentication verdicts: SPF Fail; DKIM Fail; DMARC Fail
+Scenario URL reputation: 12/95 detections; TLS certificate valid
+User clicked: Yes; password submitted: Yes

@@ -1,0 +1,3 @@
+# Learning reflection
+
+During guided training, Manaraj identified suspicious email urgency, header checks, URL reputation checks and suspicious authentication patterns. He correctly classified the phishing incident and recommended escalation. Feedback clarified that valid TLS is not proof of legitimacy, impossible travel concerns the same account rather than the same IP, two failures do not prove brute force, and account containment differs from endpoint isolation. Post-compromise log sources were introduced through guided instruction. The final multiple-choice knowledge check was 10/10; this is an informal learning assessment, not certification or independent lab validation.

@@ -1,0 +1,4 @@
+indicator,type,reason,validation
+micros0ft-security.example,domain,Lookalike sender,Synthetic only
+hxxps://office365-verify[.]example/login,URL,Credential lure,Scenario verdict 12/95; no live scan
+198.51.100.25,IP,Unusual sign-in sequence,Reserved example IP; no live reputation check
