@@ -1,0 +1,6 @@
+evidence_id,source,scenario_finding,interpretation,status
+E02,Account owner,Denies 22:15 logon,Supports suspected unauthorized access,Supplied simulation fact
+E03,VPN,No authorized session associated with activity,Validate remote access policy and alternate legitimate access paths,Supplied simulation fact
+E04,Firewall,Remote Desktop connection allowed,Supports access path but cannot establish user intent,Supplied simulation fact
+E05,Identity inventory,admin.user is privileged,Increases potential business risk,Supplied simulation fact
+E06,Asset inventory,LAB-WIN-01 is business-critical,High impact if access is misused or service disrupted,Supplied simulation fact

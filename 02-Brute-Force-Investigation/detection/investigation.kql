@@ -1,0 +1,7 @@
+// Illustrative Microsoft Sentinel query; not executed against a live workspace.
+// Adjust account format, host name, IP, and time range for your authorized dataset.
+SecurityEvent
+| where EventID in (4624, 4625)
+| where IpAddress == "203.0.113.77"
+| project TimeGenerated, Computer, Account, IpAddress, EventID, LogonType
+| order by TimeGenerated asc

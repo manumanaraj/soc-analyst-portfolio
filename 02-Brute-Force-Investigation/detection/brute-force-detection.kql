@@ -1,0 +1,20 @@
+// Example pattern: five or more RDP failures in the five minutes before a success.
+// This is illustrative KQL, not a deployed rule or validated live SIEM query.
+// Tune ingestion lag, schedule and lookback; verify account formats and logon types.
+let Window = 5m;
+let Failures = SecurityEvent
+| where EventID == 4625 and LogonType == 10
+| where isnotempty(Account) and isnotempty(Computer) and isnotempty(IpAddress)
+| project Computer, Account, IpAddress, FailureTime = TimeGenerated;
+let Successes = SecurityEvent
+| where EventID == 4624 and LogonType == 10
+| where isnotempty(Account) and isnotempty(Computer) and isnotempty(IpAddress)
+| project Computer, Account, IpAddress, SuccessTime = TimeGenerated
+| distinct Computer, Account, IpAddress, SuccessTime;
+Successes
+| join kind=inner Failures on Computer, Account, IpAddress
+| where FailureTime >= SuccessTime - Window and FailureTime < SuccessTime
+| summarize FailureCount = count(), FirstFailure = min(FailureTime),
+            LastFailure = max(FailureTime) by Computer, Account, IpAddress, SuccessTime
+| where FailureCount >= 5
+| order by SuccessTime asc

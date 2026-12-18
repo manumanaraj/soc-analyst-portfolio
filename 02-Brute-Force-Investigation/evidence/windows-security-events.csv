@@ -1,0 +1,9 @@
+time_simulated_utc,record_id,computer,account,source_ip,event_id,logon_type,logon_id,detail
+2026-12-18T21:00:00Z,001,LAB-WIN-01,admin.user,192.168.1.20,4624,10,0xA001,Baseline successful logon
+2026-12-18T22:10:00Z,002,LAB-WIN-01,admin.user,203.0.113.77,4625,10,,Failed logon
+2026-12-18T22:11:00Z,003,LAB-WIN-01,admin.user,203.0.113.77,4625,10,,Failed logon
+2026-12-18T22:12:00Z,004,LAB-WIN-01,admin.user,203.0.113.77,4625,10,,Failed logon
+2026-12-18T22:13:00Z,005,LAB-WIN-01,admin.user,203.0.113.77,4625,10,,Failed logon
+2026-12-18T22:14:00Z,006,LAB-WIN-01,admin.user,203.0.113.77,4625,10,,Failed logon
+2026-12-18T22:15:00Z,007,LAB-WIN-01,admin.user,203.0.113.77,4624,10,0xB001,Suspicious successful logon
+2026-12-18T22:15:01Z,008,LAB-WIN-01,admin.user,,4672,,0xB001,Sensitive privileges assigned to new logon

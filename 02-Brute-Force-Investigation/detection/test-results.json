@@ -1,0 +1,61 @@
+{
+  "scope": "synthetic CSV, local Python verification; no live SIEM",
+  "case_alerts": [
+    {
+      "computer": "LAB-WIN-01",
+      "account": "admin.user",
+      "source_ip": "203.0.113.77",
+      "failure_count": 5,
+      "first_failure": "2026-12-18T22:10:00Z",
+      "success_time": "2026-12-18T22:15:00Z",
+      "success_record_id": "007",
+      "verdict": "pattern detected; validate context"
+    }
+  ],
+  "tests": [
+    {
+      "test": "case: five failures + success at exact five-minute boundary",
+      "expected_alerts": 1,
+      "actual_alerts": 1,
+      "status": "PASS"
+    },
+    {
+      "test": "legitimate-user lookalike: same pattern still alerts",
+      "expected_alerts": 1,
+      "actual_alerts": 1,
+      "status": "PASS"
+    },
+    {
+      "test": "no subsequent success",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "only four failures",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "success outside window",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "different source IP on success",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "different account on success",
+      "expected_alerts": 0,
+      "actual_alerts": 0,
+      "status": "PASS"
+    }
+  ],
+  "passed": 7,
+  "total": 7
+}

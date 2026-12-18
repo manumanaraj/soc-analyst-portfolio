@@ -4,7 +4,7 @@
 
 MCA graduate (2025), based in Bengaluru, with six months of SOC academy training and practical exercises in security monitoring, log analysis, phishing investigation, and incident reporting. Seeking an entry-level SOC Analyst (L1) opportunity.
 
-## Featured investigation
+## Featured investigations
 
 ### PHISH-001 — Phishing & Microsoft 365 Account Compromise
 
@@ -17,6 +17,18 @@ A guided case study that follows an incident from credential phishing through an
 - [**Read the full investigation**](01-Phishing-Investigation/README.md)
 - [**View the professional incident report (PDF)**](01-Phishing-Investigation/incident-report.pdf)
 - [Authentication logs](01-Phishing-Investigation/evidence/authentication-logs.csv) · [Audit logs](01-Phishing-Investigation/evidence/audit-logs.csv) · [IOC register](01-Phishing-Investigation/ioc-analysis.csv)
+
+### BRUTE-001 — Windows RDP Authentication Investigation
+
+| Classification | Severity | Recommended disposition |
+|---|---|---|
+| True-positive suspicious access (simulated) | High | Escalate to SOC L2 |
+
+A guided investigation of a privileged Windows account after five failed logons and a subsequent successful remote logon. Includes Windows event correlation, authorized containment recommendations, MITRE ATT&CK mapping, example KQL, and a reproducible offline detection test.
+
+- [**Read the full investigation**](02-Brute-Force-Investigation/README.md)
+- [**View the incident report (PDF)**](02-Brute-Force-Investigation/incident-report.pdf)
+- [Synthetic Windows events](02-Brute-Force-Investigation/evidence/windows-security-events.csv) · [Detection logic and tests](02-Brute-Force-Investigation/detection/README.md) · [Test results](02-Brute-Force-Investigation/detection/test-results.json)
 
 ## Hands-on SOC academy training
 
@@ -41,5 +53,5 @@ Microsoft Sentinel, IBM QRadar (course exposure), Splunk fundamentals, KQL/SPL f
 
 ## Scope of evidence
 
-The academy skills listed above reflect hands-on training that I personally completed. PHISH-001 is a separate guided case study constructed from synthetic email and log evidence, not production incident records or actual academy tool exports. It demonstrates investigation reasoning and reporting.
+The academy skills listed above reflect hands-on training that I personally completed. PHISH-001 and BRUTE-001 are separate guided case studies constructed from synthetic evidence, not production records or actual academy tool exports. They demonstrate investigation reasoning and reporting. BRUTE-001 also includes an assisted, reproducible offline detection test; no live SIEM query or production response was performed.
 
