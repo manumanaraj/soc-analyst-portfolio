@@ -36,11 +36,11 @@ A guided investigation of a privileged Windows account after five failed logons 
 |---|---|---|
 | Likely true positive — suspicious execution (simulated) | High | Escalate to SOC L2 |
 
-A guided investigation of suspicious Office-to-PowerShell execution on a fictional finance workstation, with artifact and behavioral indicator analysis, Defender XDR hunting examples, MITRE ATT&CK mapping, and incident response recommendations.
+A guided investigation of suspicious Office-to-PowerShell execution on a fictional finance workstation, with artifact and behavioral indicator analysis, Defender XDR hunting examples, MITRE ATT&CK mapping, incident response recommendations and a reproducible offline detection test (one candidate alert; nine checks passed).
 
 - [**Read the full investigation**](03-EDR-Malware-Investigation/README.md)
 - [**View the incident report (PDF)**](03-EDR-Malware-Investigation/incident-report.pdf)
-- [Synthetic endpoint events](03-EDR-Malware-Investigation/evidence/endpoint-events.csv) · [Indicator register](03-EDR-Malware-Investigation/evidence/indicator-register.csv) · [Hunting examples](03-EDR-Malware-Investigation/hunting/README.md) · [L2 handover](03-EDR-Malware-Investigation/l2-handover.md)
+- [Synthetic endpoint events](03-EDR-Malware-Investigation/evidence/endpoint-events.csv) · [Indicator register](03-EDR-Malware-Investigation/evidence/indicator-register.csv) · [Hunting examples](03-EDR-Malware-Investigation/hunting/README.md) · [L2 handover](03-EDR-Malware-Investigation/l2-handover.md) · [Offline detection and tests](03-EDR-Malware-Investigation/detection/README.md) · [Test results](03-EDR-Malware-Investigation/detection/test-results.json)
 
 ## Hands-on SOC academy training
 
@@ -65,5 +65,5 @@ Microsoft Sentinel, IBM QRadar (course exposure), Splunk fundamentals, KQL/SPL f
 
 ## Scope of evidence
 
-The academy skills listed above reflect hands-on training that I personally completed. PHISH-001, BRUTE-001 and EDR-003 are separate guided case studies constructed from synthetic evidence, not production records or actual academy tool exports. They demonstrate investigation reasoning and reporting. BRUTE-001 also includes an assisted, reproducible offline detection test; no live SIEM query or production response was performed. EDR-003 includes assisted, illustrative Defender hunting queries that were not executed in a live tenant.
+The academy skills listed above reflect hands-on training that I personally completed. PHISH-001, BRUTE-001 and EDR-003 are separate guided case studies constructed from synthetic evidence, not production records or actual academy tool exports. They demonstrate investigation reasoning and reporting. BRUTE-001 also includes an assisted, reproducible offline detection test; no live SIEM query or production response was performed. EDR-003 includes assisted, illustrative Defender hunting queries not executed in a live tenant, and an assisted, locally executed Python detection and harmless-file hashing test over synthetic evidence.
 
