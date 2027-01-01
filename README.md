@@ -30,6 +30,18 @@ A guided investigation of a privileged Windows account after five failed logons 
 - [**View the incident report (PDF)**](02-Brute-Force-Investigation/incident-report.pdf)
 - [Synthetic Windows events](02-Brute-Force-Investigation/evidence/windows-security-events.csv) · [Detection logic and tests](02-Brute-Force-Investigation/detection/README.md) · [Test results](02-Brute-Force-Investigation/detection/test-results.json)
 
+### EDR-003 — Endpoint Malware Alert Investigation
+
+| Classification | Severity | Recommended disposition |
+|---|---|---|
+| Likely true positive — suspicious execution (simulated) | High | Escalate to SOC L2 |
+
+A guided investigation of suspicious Office-to-PowerShell execution on a fictional finance workstation, with artifact and behavioral indicator analysis, Defender XDR hunting examples, MITRE ATT&CK mapping, and incident response recommendations.
+
+- [**Read the full investigation**](03-EDR-Malware-Investigation/README.md)
+- [**View the incident report (PDF)**](03-EDR-Malware-Investigation/incident-report.pdf)
+- [Synthetic endpoint events](03-EDR-Malware-Investigation/evidence/endpoint-events.csv) · [Indicator register](03-EDR-Malware-Investigation/evidence/indicator-register.csv) · [Hunting examples](03-EDR-Malware-Investigation/hunting/README.md) · [L2 handover](03-EDR-Malware-Investigation/l2-handover.md)
+
 ## Hands-on SOC academy training
 
 | Competency | Practical activities performed during training |
@@ -53,5 +65,5 @@ Microsoft Sentinel, IBM QRadar (course exposure), Splunk fundamentals, KQL/SPL f
 
 ## Scope of evidence
 
-The academy skills listed above reflect hands-on training that I personally completed. PHISH-001 and BRUTE-001 are separate guided case studies constructed from synthetic evidence, not production records or actual academy tool exports. They demonstrate investigation reasoning and reporting. BRUTE-001 also includes an assisted, reproducible offline detection test; no live SIEM query or production response was performed.
+The academy skills listed above reflect hands-on training that I personally completed. PHISH-001, BRUTE-001 and EDR-003 are separate guided case studies constructed from synthetic evidence, not production records or actual academy tool exports. They demonstrate investigation reasoning and reporting. BRUTE-001 also includes an assisted, reproducible offline detection test; no live SIEM query or production response was performed. EDR-003 includes assisted, illustrative Defender hunting queries that were not executed in a live tenant.
 
